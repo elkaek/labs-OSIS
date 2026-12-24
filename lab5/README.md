@@ -32,6 +32,9 @@ iface enp0s8 inet dhcp
 ```
 Проверка сетевой связности с клиента до сервера:
 ```ping -c 4 192.168.1.150```
+
+---
+
 до
 
 <img width="771" height="348" alt="Снимок экрана 2026-12-25 005355" src="https://github.com/user-attachments/assets/896952e2-aa68-405d-afe2-472d2847dceb" />
@@ -43,7 +46,8 @@ iface enp0s8 inet dhcp
 
  ---
 
- после
+после
+ 
 <img width="801" height="446" alt="Снимок экрана 2026-12-25 012749" src="https://github.com/user-attachments/assets/370517ec-c802-4e27-b364-e876e0930146" />
 <img width="802" height="477" alt="Снимок экрана 2026-12-25 013232" src="https://github.com/user-attachments/assets/dba15519-ba70-4fa6-a68d-9c6f83643fac" />
 
